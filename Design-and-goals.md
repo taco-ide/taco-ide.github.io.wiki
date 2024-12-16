@@ -11,3 +11,5 @@ TACO (Teacher Assistant for Coding Online) IDE is an online service that provide
     - Console to run the code
 - AI TA
     - LLMs trained (or configured) to act like TAs
+- Labelling interface
+    - Jacob will help us with that
